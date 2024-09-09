@@ -1,3 +1,4 @@
+import utils.session
 from flask import Flask, request, render_template, redirect, jsonify
 from flask_cors import CORS
 import numpy as np
