@@ -6,3 +6,5 @@
 
 # Ignore ZIP files
 *.zip
+config.bat
+node_modules
